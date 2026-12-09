@@ -109,7 +109,7 @@ Pages refresh with stale-while-revalidate. The first visit after a push may stil
 
 | Variable | Value |
 | --- | --- |
-| `BLOG_GITHUB_REPO` | `<owner>/pentahelix-blog` |
+| `BLOG_GITHUB_REPO` | `Pentahelix-Co/pentahelix-blog` |
 | `BLOG_GITHUB_BRANCH` | `main` (default) |
 | `BLOG_GITHUB_TOKEN` | Fine-grained token with read-only **Contents** access to this repo only. Required if the repo is private; recommended either way to avoid rate limits. |
 | `BLOG_ASSETS_URL` | Public URL of the `penta-website` bucket, without a trailing slash, e.g. `https://assets.pentahelix.co` |
